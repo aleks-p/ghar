@@ -1,0 +1,7 @@
+# Compiled binaries (if built into the repo instead of $GOBIN)
+/ghar
+/dist/
+/bin/
+
+# Generated reports (auto-named: <scope>-actions-report-<timestamp>.<ext>)
+*-actions-report-*
